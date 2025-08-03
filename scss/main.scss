@@ -1,0 +1,222 @@
+@import "vars";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100vh;
+    font-family: $font-roboto;
+    background: $color-white;
+}
+
+ul {
+    list-style: none;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+// header
+.header {
+    padding: 20px 0;
+
+    &__container {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 12px;
+    }
+}
+
+.logo {
+    width: 30px;
+    height: 30px;
+
+    &:hover {
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+    }
+
+    &:hover path {
+        stroke: $color-blue;
+        transition: all 0.3s ease-in-out;
+    }
+
+    &__title {
+        font-family: $font-quicksand;
+        font-size: 35px;
+        font-weight: 500;
+        line-height: 35px;
+        color: $color-black;
+    }
+}
+
+// main
+.main {
+    padding-top: 100px;
+    padding-bottom: 100px;
+
+    &__subtitle {
+        font-family: $font-roboto;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 21px;
+        color: $color-grey;
+        margin-bottom: 15px;
+        text-transform: uppercase;
+    }
+
+    &__title {
+        font-family: $font-nunito;
+        font-size: 40px;
+        font-weight: 600;
+        line-height: 52px;
+        letter-spacing: 0.2px;
+        color: $color-black;
+        margin-bottom: 40px;
+    }
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.card {
+    max-width: 370px;
+    width: 100%;
+    height: 340px;
+    padding: 40px 45px 40px;
+
+    &:hover {
+        cursor: pointer;
+        border: 1px solid $color-green;
+        border-radius: 8px;
+        transition: all 0.5s ease-in-out;
+    }
+
+    &__icon {
+        display: block;
+        width: 45px;
+        height: 45px;
+        margin-bottom: 20px;
+        fill: #007FFC;
+    }
+
+    &:hover &__icon {
+        cursor: pointer;
+        fill: $color-green;
+        transition: all 0.5s ease-in-out;
+    }
+
+    &__title {
+        font-family: $font-roboto;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 21.3px;
+        letter-spacing: 0.2px;
+        color: $color-black;
+        margin-bottom: 15px;
+    }
+    &__text {
+        font-family: $font-roboto;
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 28px;
+        color: $color-black;
+        margin-bottom: 30px;
+    }
+
+    &__button {
+        font-family: $font-roboto;
+        font-size: 16px;
+        font-weight: 600;
+        color: $color-green;
+        border: none;
+        outline: none;
+    }
+
+    &:hover &__button {
+            cursor: pointer;
+            text-decoration: underline;
+            transition: all 0.5s ease-in-out;
+            color: $color-blue;
+        }
+}
+
+// footer
+.footer {
+    padding: 40px 0;
+    background-color: $color-black;
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    &__logo_wrapper {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 12px;
+    }
+
+    &__logo_title {
+        color: $color-white;
+    }
+
+    &__logo {
+        width: 35px;
+        height: 35px;
+    }
+
+    &__list {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &__item {
+        width: 38px;
+        height: 38px;
+        background-color: $color-light-grey;
+        border-radius: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    &__img {
+        width: 20px;
+        height: 20px;
+        fill: $color-black;
+    }
+
+    &__img:hover {
+            cursor: pointer;
+            fill: $color-green;
+            transition: all 0.3s ease-in-out;
+    }
+
+    .Logo:hover {
+        cursor: pointer;
+        transition: all 0.3s ease-in-out;
+
+        &:hover path {
+            transition: all 0.3s ease-in-out;
+            fill: $color-blue;
+        }
+    }
+
+}
