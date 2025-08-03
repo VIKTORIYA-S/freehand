@@ -197,6 +197,19 @@ ul {
         align-items: center;
     }
 
+    // &__item:hover {
+    //     cursor: pointer;
+    //     background-color: $color-green;
+    //     transition: all 0.3s ease-in-out;
+    // }
+
+    &__item:hover path {
+        fill: $color-green;
+        cursor: pointer;
+        background-color: $color-green;
+        transition: all 0.3s ease-in-out;
+    }
+
     &__img {
         width: 20px;
         height: 20px;
@@ -220,3 +233,33 @@ ul {
     }
 
 }
+
+// .footer__item:hover {
+//     background-color: $color-light-grey;
+//     cursor: pointer;
+// }
+
+
+// li:hover {
+//     cursor: pointer;
+//     background-color: $color-green;
+// }
+
+
+// #instagram:hover   {
+//         cursor: pointer;
+//         background-color: $color-green;
+//         transition: all 0.3s ease-in-out;
+//  }
+
+
+// li#instagram:hover  {
+//     cursor: pointer;
+//     transition: all 0.3s ease-in-out;
+// }
+
+
+// footer ul li#instagram:hover  {
+//     cursor: pointer;
+//     transition: all 0.3s ease-in-out;
+// }
